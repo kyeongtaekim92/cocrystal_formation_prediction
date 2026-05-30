@@ -1,5 +1,3 @@
 .venv/
-data/
-model/
 __pycache__/
 cocrystal_formation_prediction_SVM.py
